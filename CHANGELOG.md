@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-14
+
+### Added
+- bump Stalwart app image to v1.3.0
+
+
+
 ## [1.2.4] - 2026-12-08
 
 ### Fixed
