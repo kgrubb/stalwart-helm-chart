@@ -1,0 +1,63 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/category: integration-delivery
+  artifacthub.io/containsSecurityUpdates: "false"
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: |
+    - name: support
+      url: https://github.com/kgrubb/stalwart-helm-chart/issues
+    - name: source
+      url: https://github.com/kgrubb/stalwart-helm-chart
+  artifacthub.io/prerelease: "false"
+  artifacthub.io/signKey: |
+    fingerprint: AFB495384FDAD4EDC0EBF8FECA999A73395F45FD
+    url: https://kgrubb.github.io/stalwart-helm-chart/public.key
+apiVersion: v2
+appVersion: v1.3.1
+dependencies:
+- - condition: valkey.enabled
+  name: valkey
+  repository: oci://ghcr.io/valkey-io/valkey-helm
+  version: 0.12.0
+description: Helm chart for the Stalwart mail and collaboration server
+home: https://stalw.art
+icon: https://kgrubb.github.io/stalwart-helm-chart/logo.svg
+keywords:
+- - mail
+- - smtp
+- - imap
+- - jmap
+- - stalwart
+maintainers:
+- - email: 8471701+kgrubb@users.noreply.github.com
+  name: kgrubb
+  url: https://github.com/kgrubb
+name: stalwart
+sources:
+- - https://github.com/stalwartlabs/stalwart
+- - https://stalw.art/docs/cluster/orchestration/kubernetes/
+- - https://github.com/kgrubb/stalwart-helm-chart
+type: application
+version: 1.3.1
+
+...
+files:
+  stalwart-1.3.1.tgz: sha256:a31b80fc3ef730d4ae09deb5f21edce661ab42952e2d502b1409728c89199e9a
+-----BEGIN PGP SIGNATURE-----
+
+wsFcBAEBCgAQBQJrI3PiCRDKmZpzOV9F/QAAP+YQABjXVC5YZFRWpvroGjPYWJC9
+6Ax7YIcEZqXjsOPrQWCHhKJUVt5fwh6hMUaBg6anoeXQkMAXUq6cgkoWV6WRnqH6
+6BzXA7nwnOiTuqS3eF7ixbN1pYN5UHPp3s1V23yvZp+FFBnKL4LVx1cCeMPoboGU
+ZzO1TPDFhNvjq4zFPdkiTCaAmplySoW9ACZFNST7/c/Ys3wMaPN6ofUxNoiyG1/c
+Lx/xw63GUSbLk3sYa+CiR6R2xps+mAme847TuA2zUzJgWK+jJuhyds76FQFYVj21
+ccxkmP5GnkJ+2eH9MzHC3cJ4tEkkfu/UFSVmhLbubrW61KjjbfJmh/5cgVaI3g7I
+F7+sxiLOo553gEPEvijArAwd6wBT+RgTqMXr8UwcKdSogFZlFUBClT42PlrZx8yT
+D3dx9q3etTArBAiXDkvGSgYxVHpqFT292j5zFxgYmUyGglzy4L0MnjF/ZP55IkaS
+Z1zE2zVevA0+QHZ4y5mPnlHygqwdDIYBFWWa0nDuw7nIKYHbsrrgiZpm6Xyu+xlQ
+Z/EOY5J1JIM3KoIcxOjiPDuPD824ALVkSBQ3vRQ//7rFZUoOL9KYEG18K24cz64L
+eqVYZCBgEc75TCgGllSAGqCcrhy75isGb2lPoRG2jwp8Hx9WncW86CpmHcbGFLiw
+Rhh/OGwgxYAMnjbZ4YQi
+=vtzH
+-----END PGP SIGNATURE-----
