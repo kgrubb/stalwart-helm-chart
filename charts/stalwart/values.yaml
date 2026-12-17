@@ -87,6 +87,9 @@ apply:
   # Unused by apply hooks (always in-cluster Service). Kept for schema compat.
   apiUrl: ""
   ttlSecondsAfterFinished: 300
+  # Extra plan lines appended after InMemoryStore/Coordinator. Needs coordinator
+  # or valkey.enabled. Changing them restarts the StatefulSet.
+  extraPlan: []
 
 # One-shot RocksDB PVC -> shared store (pre-upgrade). Set once, then disable.
 # https://stalw.art/docs/management/maintenance/migration/

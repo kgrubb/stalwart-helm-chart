@@ -80,6 +80,11 @@ jobs:
             f && /Coordinator/{c=NR}
             END{exit !(i && c && i<c)}
           ' /tmp/ha-render.yaml
+          extra='{"@type":"update","object":"MtaStageData","value":{"maxMessages":{"else":"50"}}}'
+          helm template test charts/stalwart \
+            -f charts/stalwart/ci/ha-cluster-values.yaml \
+            --set-json "apply.extraPlan=[$extra]" \
+            | grep -qF "$extra"
           helm template test charts/stalwart \
             -f charts/stalwart/ci/ha-cluster-values.yaml \
             --set valkey.fullnameOverride=myvk \
