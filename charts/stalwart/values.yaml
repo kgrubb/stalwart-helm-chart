@@ -87,6 +87,16 @@ apply:
   # Unused by apply hooks (always in-cluster Service). Kept for schema compat.
   apiUrl: ""
   ttlSecondsAfterFinished: 300
+  # Extra plan operations, one line each after InMemoryStore and Coordinator.
+  # A change here changes the plan hash, which rolls the StatefulSet.
+  # https://stalw.art/docs/management/cli/plan-format/
+  extraPlan: []
+  # extraPlan:
+  #   - "@type": upsert
+  #     object: AllowedIp
+  #     matchOn: [address]
+  #     value:
+  #       pods: {address: 192.0.2.0/24}
 
 # One-shot RocksDB PVC -> shared store (pre-upgrade). Set once, then disable.
 # https://stalw.art/docs/management/maintenance/migration/

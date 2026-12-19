@@ -394,6 +394,9 @@ data:
   plan.ndjson: |
     {"@type":"update","object":"InMemoryStore","value":{{ include "stalwart.inMemoryObject" . }}}
     {"@type":"update","object":"Coordinator","value":{{ include "stalwart.coordinatorObject" . }}}
+    {{- range .Values.apply.extraPlan }}
+    {{ toJson . }}
+    {{- end }}
 ---
 apiVersion: batch/v1
 kind: Job
