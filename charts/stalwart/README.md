@@ -22,6 +22,7 @@ Deploys [Stalwart Mail Server](https://stalw.art/) as a StatefulSet with persist
 | `coordinator` | `{}` | Coordinator singleton (`stalwart-cli apply` when set) |
 | `apply.image` | `stalwartlabs/cli:1.0.14` | Pinned official CLI |
 | `apply.kubectlImage` | `alpine/kubectl:1.37.1` | Rollout / migrate prepare |
+| `apply.extraPlan` | `[]` | Extra `stalwart-cli apply` plan operations (needs a coordinator or `valkey.enabled`) |
 | `migration.enabled` | `false` | One-shot RocksDB PVC → shared store (not 0.16→1.0) |
 | `migration.dataClaim` | `""` | Required when migrating (e.g. `data-…-0`) |
 | `v1Migrate.enabled` | `false` | One-shot 0.16 → 1.0 via `stalwart-migrate` |

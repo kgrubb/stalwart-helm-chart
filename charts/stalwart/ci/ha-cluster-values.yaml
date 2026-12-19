@@ -18,6 +18,13 @@ envFrom:
       name: stalwart-db
 valkey:
   enabled: true
+apply:
+  extraPlan:
+    - "@type": upsert
+      object: AllowedIp
+      matchOn: [address]
+      value:
+        pods: {address: 192.0.2.0/24}
 podDisruptionBudget:
   enabled: true
 affinity:
