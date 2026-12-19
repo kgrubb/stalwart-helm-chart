@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-19
+
+### Added
+- add apply.extraPlan for db-backed settings ([#49](https://github.com/kgrubb/stalwart-helm-chart/pull/49))
+  - add `apply.extraPlan`, rendered one line per item after `InMemoryStore` and `Coordinator`
+  - allow it in the values schema and document it in the readme
+  - cover it in the ha ci fixture
+- add apply.extraPlan for db-backed settings
+
+
+
 ## [1.3.1] - 2026-12-17
 
 ### Fixed
