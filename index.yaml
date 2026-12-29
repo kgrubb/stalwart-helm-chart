@@ -15,6 +15,50 @@ entries:
         fingerprint: AFB495384FDAD4EDC0EBF8FECA999A73395F45FD
         url: https://kgrubb.github.io/stalwart-helm-chart/public.key
     apiVersion: v2
+    appVersion: v1.4.0
+    created: "2026-12-29T06:51:56.060472332Z"
+    dependencies:
+    - condition: valkey.enabled
+      name: valkey
+      repository: oci://ghcr.io/valkey-io/valkey-helm
+      version: 0.12.0
+    description: Helm chart for the Stalwart mail and collaboration server
+    digest: d9743cac4421e04b5511860a10b378d4ac0125fb45ba76a057acf1a492da10c9
+    home: https://stalw.art
+    icon: https://kgrubb.github.io/stalwart-helm-chart/logo.svg
+    keywords:
+    - mail
+    - smtp
+    - imap
+    - jmap
+    - stalwart
+    maintainers:
+    - email: 8471701+kgrubb@users.noreply.github.com
+      name: kgrubb
+      url: https://github.com/kgrubb
+    name: stalwart
+    sources:
+    - https://github.com/stalwartlabs/stalwart
+    - https://stalw.art/docs/cluster/orchestration/kubernetes/
+    - https://github.com/kgrubb/stalwart-helm-chart
+    type: application
+    urls:
+    - stalwart-1.5.0.tgz
+    version: 1.5.0
+  - annotations:
+      artifacthub.io/category: integration-delivery
+      artifacthub.io/containsSecurityUpdates: "false"
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: support
+          url: https://github.com/kgrubb/stalwart-helm-chart/issues
+        - name: source
+          url: https://github.com/kgrubb/stalwart-helm-chart
+      artifacthub.io/prerelease: "false"
+      artifacthub.io/signKey: |
+        fingerprint: AFB495384FDAD4EDC0EBF8FECA999A73395F45FD
+        url: https://kgrubb.github.io/stalwart-helm-chart/public.key
+    apiVersion: v2
     appVersion: v1.3.2
     created: "2026-12-22T06:25:01.649926899Z"
     dependencies:
@@ -2894,4 +2938,4 @@ entries:
     urls:
     - https://kgrubb.github.io/stalwart-helm-chart/stalwart-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-22T06:25:01.650031253Z"
+generated: "2026-12-29T06:51:56.060688558Z"
